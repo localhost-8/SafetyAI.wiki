@@ -16,39 +16,14 @@
 /info <br> - Shows useful server information. <br><br>
 /qinfo <br> - Shows you useful information about a user <br><br>
 /write_prefix <br> - new prefix for staff command. <br><br>
-/dm - for a personal chat. ->
-для личного чата.
-/qnick - quickly change the nickname on the server. ->
-быстро сменить никнейм на сервере.
-/clear - clear the entire chat in 5-10 seconds. ->
-счистить весь чат за 5-10 секунд.
-/qchannel - create a new chat. ->
-создать новый чат.
-/ban - Bans a member. ->
-создать новый чат.
-/clears - Clears the community from the user. ->
-счищает сообщество от пользователя.
-/lockdown - Kicks a member. ->
-закрыть чат для пользователя
-/unlock - Unbans a member. ->
-открыть чат для пользователя
-/qchdel - isolation channel. ->
-удалить канал.
-/remove - remove a role from a user. ->
-удалить роль пользователя.
-/browser - search for information on a subject. ->
-поиск информации по теме.
-Add to your server -> 
- Добавить на свой сервер
-⌨
-Official bot server -> 
- Официальный бот-сервер:
-
-Developer Terms of Service -> 
- Условия использования для разработчиков:
-
-Discord Developer Policy -> 
- Политика Discord для разработчиков:
-
-Learn more about bot users -> 
- Узнайте больше о пользователях-ботах:
+/dm <br> - for a personal chat. <br><br>
+/qnick <br> - quickly change the nickname on the server. <br><br>
+/clear <br> - clear the entire chat in 5-10 seconds. <br><br>
+/qchannel <br> - create a new chat. <br><br>
+/ban <br>- Bans a member. <br><br>
+/clears <br> - Clears the community from the user. <br><br>
+/lockdown <br> - Kicks a member. <br><br>
+/unlock <br> - Unbans a member. <br><br>
+/qchdel <br> - isolation channel. <br><br>
+/remove <br>- remove a role from a user. <br><br>
+/browser <br> - search for information on a subject. <br><br>
