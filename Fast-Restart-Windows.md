@@ -13,4 +13,5 @@ Shutdown - restart the bot to update the bot.<br>
 History \ bad_word - submit the completed list.<br>
 Browser - server data search.<br>
 Webhook \ Webhook2 - transfer control to webhook.<br>
+Settings  - rebuild discord bot.<br>
 
