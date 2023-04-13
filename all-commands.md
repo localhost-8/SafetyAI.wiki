@@ -1,7 +1,5 @@
 <br>
-![image](https://user-images.githubusercontent.com/119116574/231834419-3b517416-b8bd-4989-b1fa-e6e34ce52693.png)
-<br>
-**/login_echo** <br> - register input/output. <br><br>
+**login_echo** <br> - register input/output. <br><br>
 **/cl_login** <br>  delete all echo channels. <br><br>
 **/cl_bad_word2** <br> - clear the blacklist <br><br>
 **/cl_history** <br> - clear history <br><br>
