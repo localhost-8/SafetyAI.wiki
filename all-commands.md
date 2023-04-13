@@ -1,31 +1,19 @@
 <br>
 ![image](https://user-images.githubusercontent.com/119116574/231834419-3b517416-b8bd-4989-b1fa-e6e34ce52693.png)
 <br>
-/login_echo <br> - register input/output. -><br>
-регистр ввода/вывода.<br>
-/cl_login  delete all echo channels. ->
-удалить все эхо-каналы.
-/cl_bad_word2 - clear the blacklist ->
-очистить черный список
-/cl_history  - clear history ->
-очистить историю
-/cl_index - clear the index ->
-очистить индекс
-/qrule34  - content for 18+ ->
-контент для 18+
-/rule34  - content for 18+ ->
-контент для 18+
-/nsfw  - content for 18+ ->
-контент для 18+
-/webhook /webhook2   - webhook management ->
-управление веб-перехватчиками
-/changestatus   - change the status of the bot ->
-изменить статус бота
-/login_echo - register input/output. ->
-регистр ввода/вывода.
-/search - search in history. ->
-поиск в истории
-/avatar - Shows you a users profile picture. ->
+**/login_echo** <br> - register input/output. <br><br>
+**/cl_login** <br>  delete all echo channels. <br><br>
+**/cl_bad_word2** <br> - clear the blacklist <br><br>
+**/cl_history** <br> - clear history <br><br>
+**/cl_index** <br> - clear the index <br><br>
+**/qrule34** <br>  - content for 18+ <br><br>
+**/rule34** <br>  - content for 18+ <br><br>
+**/nsfw** <br> - content for 18+ <br><br>
+**/webhook /webhook2** <br>  - webhook management <br><br>
+**/changestatus** <br> - change the status of the bot <br><br>
+**/login_echo** <br> - register input/output. <br><br>
+**/search** <br> - search in history. <br><br>
+**/avatar** <br> - Shows you a users profile picture. <br><br>
 Показывает изображение профиля пользователя
 /qhelp - Shows you a help embed. ->
 Показывает вам встроенную справку
