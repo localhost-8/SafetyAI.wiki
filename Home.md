@@ -1,54 +1,54 @@
 Welcome to the SafetyAI wiki!
-Bot positions: <br>
+<br> Bot positions: <br>
  search process 🔎 - searches for data on nearby disks of the server.
  verification ✔ - the chat message has been checked for content.
  $help /qhelp 3.5V - help command and version.
 
-**Class passes to check:**
-skip >> 1-system name.
- Explanation: 
-  This client is a robot
-
-skip >> 2-channel.is_nsfw()
- Explanation:
-  The channel has the right not to touch
-
-skip >> 3-system id
- Explanation:
-  This user is part of the administrative block. 
-
-
-**Class mention content checks:**
-HOST_Channel Locked. 1.5 V - mentioning insults towards users or the administrator himself.
-Explanation:
- The machine closes the chat to the user for a certain amount of time as a punishment.
-
-HOST_Channel Locked. 2.0 V - mentioning links to websites.
-Explanation:
- The machine closes the chat to the user for a certain amount of time as a punishment.
-
-**Class checking the client in the database:**
-Channel Locked 3.1 - Your account has been blacklisted.
- Explanation:
-  The machine bans the user's account for 60 seconds.
-
-Channel Locked 3.2 - The account was created not long ago.
- Explanation:
-  The machine bans the user's account for 60 seconds.
-
-Channel Locked 3.3 - the client's token is fake and was created to crash the server.
- Explanation:
-  The machine bans the user's account for 60 seconds.
-
-**Class checking servers in the database:**
-error404! (1) >> your server was banned for violating the rules!
- Explanation:
-  Then the machine refuses to support the entire server.
-
-error404! (2) >> the channel is no longer supported by the machine! you broke her rules.
- Explanation:
-  Then the machine refuses to support the entire server.
-
-error404! (3) >> you were banned by the server for violating the rules!
- Explanation:
-  In these cases, the machine bans the user who violates its rights.
+<br> **Class passes to check:** <br>
+skip >> 1-system name. <br>
+ Explanation: <br>
+  This client is a robot <br>
+<br>
+skip >> 2-channel.is_nsfw() <br>
+ Explanation: <br>
+  The channel has the right not to touch <br>
+<br>
+skip >> 3-system id <br>
+ Explanation: <br>
+  This user is part of the administrative block.  <br>
+<br>
+<br>
+**Class mention content checks:**  <br>
+HOST_Channel Locked. 1.5 V - mentioning insults towards users or the administrator himself. <br>
+Explanation: <br>
+ The machine closes the chat to the user for a certain amount of time as a punishment. <br>
+<br>
+HOST_Channel Locked. 2.0 V - mentioning links to websites. <br>
+Explanation: <br>
+ The machine closes the chat to the user for a certain amount of time as a punishment. <br>
+<br>
+**Class checking the client in the database:** <br>
+Channel Locked 3.1 - Your account has been blacklisted. <br>
+ Explanation: <br>
+  The machine bans the user's account for 60 seconds. <br>
+<br>
+Channel Locked 3.2 - The account was created not long ago. <br>
+ Explanation: <br>
+  The machine bans the user's account for 60 seconds. <br>
+<br>
+Channel Locked 3.3 - the client's token is fake and was created to crash the server. <br>
+ Explanation: <br>
+  The machine bans the user's account for 60 seconds. <br>
+<br>
+**Class checking servers in the database:** <br>
+error404! (1) >> your server was banned for violating the rules! <br>
+ Explanation: <br>
+  Then the machine refuses to support the entire server. <br>
+<br>
+error404! (2) >> the channel is no longer supported by the machine! you broke her rules. <br> 
+ Explanation: <br>
+  Then the machine refuses to support the entire server. <br>
+<br>
+error404! (3) >> you were banned by the server for violating the rules! <br>
+ Explanation: <br>
+  In these cases, the machine bans the user who violates its rights. <br>
