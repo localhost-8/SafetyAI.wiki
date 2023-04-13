@@ -7,3 +7,4 @@ Welcome to the SafetyAI wiki!
 ![image](https://user-images.githubusercontent.com/119116574/231827045-8eaa9dff-894a-49f8-816b-a1a6ce245648.png)
 <br>-This is a channel for mentioning that you can reconfigure quick windows for yourself.<br>
 When sending a request to the settings window, you can select the desired item for the project.<br>
+-This only works when the bot has rights to create roles on the server.<br>
