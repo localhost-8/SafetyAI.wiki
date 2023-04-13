@@ -1,9 +1,10 @@
 Welcome to the SafetyAI wiki!
+<br>
 <br> Bot positions: <br>
  search process 🔎 - searches for data on nearby disks of the server.
  verification ✔ - the chat message has been checked for content.
  $help /qhelp 3.5V - help command and version.
-
+<br>
 <br> **Class passes to check:** <br>
 skip >> 1-system name. <br>
  Explanation: <br>
@@ -39,6 +40,7 @@ Channel Locked 3.2 - The account was created not long ago. <br>
 Channel Locked 3.3 - the client's token is fake and was created to crash the server. <br>
  Explanation: <br>
   The machine bans the user's account for 60 seconds. <br>
+<br>
 <br>
 **Class checking servers in the database:** <br>
 error404! (1) >> your server was banned for violating the rules! <br>
