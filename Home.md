@@ -1,5 +1,4 @@
 Welcome to the SafetyAI wiki!
-![Welcome!](https://media.discordapp.net/attachments/1038582736266461194/1045842502508351618/2022-11-26_02-02-30_Trim_Trim.gif)
 Bot positions: <br>
  search process 🔎 - searches for data on nearby disks of the server.
  verification ✔ - the chat message has been checked for content.
@@ -53,3 +52,4 @@ error404! (2) >> the channel is no longer supported by the machine! you broke he
 error404! (3) >> you were banned by the server for violating the rules!
  Explanation:
   In these cases, the machine bans the user who violates its rights.
+![Welcome!](https://media.discordapp.net/attachments/1038582736266461194/1045842502508351618/2022-11-26_02-02-30_Trim_Trim.gif)
