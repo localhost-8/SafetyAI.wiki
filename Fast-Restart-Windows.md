@@ -15,3 +15,4 @@ Browser - server data search.<br>
 Webhook \ Webhook2 - transfer control to webhook.<br>
 Settings  - rebuild discord bot.<br>
 clear -Сommands to clear the channel.<br>
+write_prefix - set new prefix <br>
