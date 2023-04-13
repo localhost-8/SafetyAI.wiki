@@ -2,4 +2,7 @@ Welcome to the SafetyAI wiki!
 <br>
 ![Welcome!](https://cdn.discordapp.com/attachments/1038582736266461194/1045842502508351618/2022-11-26_02-02-30_Trim_Trim.gif)
 <br>
+<br>
 **Fast Restart Windows** <br>
+![image](https://user-images.githubusercontent.com/119116574/231827045-8eaa9dff-894a-49f8-816b-a1a6ce245648.png)
+<br>-This is a channel for mentioning that you can reconfigure quick windows for yourself.<br>
