@@ -8,7 +8,7 @@ Welcome to the SafetyAI wiki!
 <br>-This is a channel for mentioning that you can reconfigure quick windows for yourself.<br>
 When sending a request to the settings window, you can select the desired item for the project.<br>
 -This only works when the bot has rights to create roles on the server.<br><br>
-Сommands to control the life of the bot.<br>
+**Сommands to control the life of the bot.**<br>
 Shutdown - restart the bot to update the bot.<br>
 History \ bad_word - submit the completed list.<br>
 
