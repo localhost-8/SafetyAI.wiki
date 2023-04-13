@@ -1,3 +1,1 @@
-** Fast Restart Windows **
-/n
-lol
+** Fast Restart Windows ** <br>
