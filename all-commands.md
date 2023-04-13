@@ -1,26 +1,21 @@
 <br>
-**login_echo** <br> - register input/output. <br><br>
-**/cl_login** <br>  delete all echo channels. <br><br>
-**/cl_bad_word2** <br> - clear the blacklist <br><br>
-**/cl_history** <br> - clear history <br><br>
-**/cl_index** <br> - clear the index <br><br>
-**/qrule34** <br>  - content for 18+ <br><br>
-**/rule34** <br>  - content for 18+ <br><br>
-**/nsfw** <br> - content for 18+ <br><br>
-**/webhook /webhook2** <br>  - webhook management <br><br>
-**/changestatus** <br> - change the status of the bot <br><br>
-**/login_echo** <br> - register input/output. <br><br>
-**/search** <br> - search in history. <br><br>
-**/avatar** <br> - Shows you a users profile picture. <br><br>
-Показывает изображение профиля пользователя
-/qhelp - Shows you a help embed. ->
-Показывает вам встроенную справку
-📝 /info - Shows useful server information. ->
-полезная информация о сервере.
-/qinfo - Shows you useful information about a user ->
-показывает полезную информацию о пользователе.
-/write_prefix - new prefix for staff command. ->
-новый префикс для штабной команды.
+/login_echo <br> - register input/output. <br><br>
+/cl_login <br>  delete all echo channels. <br><br>
+/cl_bad_word2 <br> - clear the blacklist <br><br>
+/cl_history <br> - clear history <br><br>
+/cl_index <br> - clear the index <br><br>
+/qrule34 <br>  - content for 18+ <br><br>
+/rule34 <br>  - content for 18+ <br><br>
+/nsfw <br> - content for 18+ <br><br>
+/webhook /webhook2 <br>  - webhook management <br><br>
+/changestatus <br> - change the status of the bot <br><br>
+/login_echo <br> - register input/output. <br><br>
+/search <br> - search in history. <br><br>
+/avatar <br> - Shows you a users profile picture. <br><br>
+/qhelp <br> - Shows you a help embed. <br><br>
+/info <br> - Shows useful server information. <br><br>
+/qinfo <br> - Shows you useful information about a user <br><br>
+/write_prefix <br> - new prefix for staff command. <br><br>
 /dm - for a personal chat. ->
 для личного чата.
 /qnick - quickly change the nickname on the server. ->
