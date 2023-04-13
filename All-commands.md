@@ -2,6 +2,8 @@ Welcome to the SafetyAI wiki!
 <br>
 ![Welcome!](https://cdn.discordapp.com/attachments/1038582736266461194/1045842502508351618/2022-11-26_02-02-30_Trim_Trim.gif)
 <br>
+**All commands:**
+<br>
 /login_echo <br> - register input/output. <br><br>
 /cl_login <br>  delete all echo channels. <br><br>
 /cl_bad_word2 <br> - clear the blacklist <br><br>
