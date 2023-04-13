@@ -12,5 +12,5 @@ When sending a request to the settings window, you can select the desired item f
 Shutdown - restart the bot to update the bot.<br>
 History \ bad_word - submit the completed list.<br>
 Browser - server data search.<br>
-Webhook \ Webhook2 - transfer control to webhook<br>
+Webhook \ Webhook2 - transfer control to webhook.<br>
 
