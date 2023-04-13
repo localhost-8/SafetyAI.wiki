@@ -1,6 +1,6 @@
 Welcome to the SafetyAI wiki!
 ![Welcome!](https://media.discordapp.net/attachments/1038582736266461194/1045842502508351618/2022-11-26_02-02-30_Trim_Trim.gif)
-Bot positions:
+Bot positions: <br>
  search process 🔎 - searches for data on nearby disks of the server.
  verification ✔ - the chat message has been checked for content.
  $help /qhelp 3.5V - help command and version.
