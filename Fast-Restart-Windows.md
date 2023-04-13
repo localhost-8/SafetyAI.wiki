@@ -14,4 +14,5 @@ History \ bad_word - submit the completed list.<br>
 Browser - server data search.<br>
 Webhook \ Webhook2 - transfer control to webhook.<br>
 Settings  - rebuild discord bot.<br>
-
+![image](https://user-images.githubusercontent.com/119116574/231831459-6f8ef8b6-c52e-46a1-9920-1b566996a358.png)
+-Сommands to clear the channel.<br>
