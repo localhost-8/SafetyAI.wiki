@@ -1,4 +1,4 @@
-Welcome to the SafetyAI wiki!<br><br>
+**Welcome to the SafetyAI wiki!**<br><br>
 
 [Add to your server: ⌨](https://discord.com/api/oauth2/authorize?client_id=1020080505384873984&permissions=8&scope=bot%20applications.commands) <br>
 
