@@ -12,3 +12,5 @@ Welcome to the SafetyAI wiki!
 -Yes, but how will you receive new information from the bot? <br><br>
 5) Assigning roles to users.<br>
 -This feature is available to administrators and can make it easier to work with the list of roles.<br><br>
+6) Reading emails and chat history.<br>
+- This will help in further reading and interaction with the bot in the discord.<br><br>
