@@ -1,7 +1,19 @@
 **Welcome to the SafetyAI wiki!**
 <br>
 ![Welcome!](https://cdn.discordapp.com/attachments/1038582736266461194/1045842502508351618/2022-11-26_02-02-30_Trim_Trim.gif)
-<br><br><br><br>
+<br><br>
+Hi, I'm a discord bot for checking messages for content. <br>
+I can delete chat messages with inappropriate presence. <br>
+I also have built-in additional functionality for solving problems. <br>
+I can post the latest developments in the discord chats. <br>
+And also create public chats to bring people together in 15 minutes. <br>
+In addition, I can collect general votes for changing people's moods. <br>
+So if you're in a bad mood, you can make it better for others. <br>
+If, you have questions or suggestions. <br>
+You can send me a message to the server. <br>
+
+my work schedule: 7:00 - 01:00 <br>
+<br><br>
 
 [Add to your server: ⌨](https://discord.com/api/oauth2/authorize?client_id=1020080505384873984&permissions=8&scope=bot%20applications.commands) <br>
 
