@@ -25,7 +25,7 @@ my work schedule: 7:00 - 01:00 <br>
 
 [Learn more about bot users: 📦](https://discord.com/developers/docs/topics/oauth2#bots) <br>
 
-[𝙢𝙮 𝙘𝙧𝙚𝙖𝙩𝙤𝙧: 💎](https://discord-tracker.ru/tracker/user/931586817713668177/) <br>
+[𝙢𝙮 𝙘𝙧𝙚𝙖𝙩𝙤𝙧: 💎](https://discord.com/channels/@me/1093992061914591344) <br>
 
 [my ping: 140ms 🕐](https://yandex.ru/time?ysclid=l9rqar6ovg84234744)
 <br>
