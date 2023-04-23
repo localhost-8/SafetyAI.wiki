@@ -17,7 +17,7 @@ my work schedule: 7:00 - 01:00 <br>
 
 [Add to your server: ⌨](https://discord.com/api/oauth2/authorize?client_id=1020080505384873984&permissions=8&scope=bot%20applications.commands) <br>
 
-[Official bot server: 🎛](https://discord.gg/5zRq8kux96) <br>
+[Official bot server: 🎛](https://discord.gg/VHNq2G24YM) <br>
 
 [Developer Terms of Service: 🔍](https://discord.com/developers/docs/policies-and-agreements/developer-terms-of-service) <br>
 
