@@ -10,6 +10,8 @@ When sending a request to the settings window, you can select the desired item f
 Shutdown - restart the bot to update the bot.<br>
 History \ bad_word - submit the completed list.<br>
 Browser - server data search.<br>
+<br>
+![image](https://user-images.githubusercontent.com/119116574/233839712-501a3294-e89e-4d31-9598-205778e3ea4f.png)
 Webhook \ Webhook2 - transfer control to webhook.<br>
 Settings  - rebuild discord bot.<br>
 clear -Сommands to clear the channel.<br>
