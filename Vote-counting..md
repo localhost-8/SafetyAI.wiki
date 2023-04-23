@@ -10,3 +10,5 @@ Remember that your decision is the basic unit in the reputation of everything. <
 
 Voting results come in private messages to its creators.<br>
 -So that you will always be aware of the evaluation of pictures with cats!<br>
+
+![image](https://user-images.githubusercontent.com/119116574/233839621-271e74dd-b084-41ce-b169-e82d92cebdcf.png)
