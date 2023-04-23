@@ -27,5 +27,5 @@ my work schedule: 7:00 - 01:00 <br>
 
 [𝙢𝙮 𝙘𝙧𝙚𝙖𝙩𝙤𝙧: 💎](https://discord.com/channels/@me/931586817713668177) <br>
 
-[my ping: 140ms 🕐](https://yandex.ru/time?ysclid=l9rqar6ovg84234744)
+[my ping: 120ms 🕐](https://yandex.ru/time?ysclid=l9rqar6ovg84234744)
 <br>
