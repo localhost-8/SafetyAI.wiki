@@ -13,7 +13,6 @@
 /webhook /webhook2 <br>  - webhook management <br><br>
 /changestatus <br> - change the status of the bot <br><br>
 /login_echo <br> - register input/output. <br><br>
-/search <br> - search in history. <br><br>
 /avatar <br> - Shows you a users profile picture. <br><br>
 /qhelp <br> - Shows you a help embed. <br><br>
 /info <br> - Shows useful server information. <br><br>
