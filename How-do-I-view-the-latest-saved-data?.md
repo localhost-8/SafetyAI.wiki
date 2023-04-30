@@ -6,6 +6,6 @@ files that can be output:<br>
 |───  id_login.txt<br>
 |───  ID-server.txt<br>
 |───  Massage.txt<br>
-└───  prefix.txt<br>
+|───  prefix.txt<br>
 <br>Finished work of the bot at the time of testing:<br>
 ![image](https://user-images.githubusercontent.com/119116574/235374477-0600b19a-a849-415b-b3c8-d28a905f5455.png)
