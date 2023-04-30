@@ -4,7 +4,7 @@ When sending a request to the settings window, you can select the desired item f
 -This only works when the bot has rights to create roles on the server.<br><br>
 **Сommands to control the life of the bot.**<br>
 *`Shutdown`* - restart the bot to update the bot.<br>
-*`History`* \ *`bad_word`* - submit the completed list.<br>
+*`History` \ `bad_word`* - submit the completed list.<br>
 *`Browser`* - server data search.<br>
 *`Webhook` \ `Webhook2`* - transfer control to webhook.<br>
 *`Settings`*  - rebuild discord bot.<br>
