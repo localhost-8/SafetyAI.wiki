@@ -2,7 +2,6 @@
 <br><br>
 **All commands:**
 <br>
-``/login_echo`` <br> - register input/output. <br><br>
 ``/cl_login`` <br>  delete all echo channels. <br><br>
 ``/cl_bad_word2`` <br> - clear the blacklist <br><br>
 ``/cl_history`` <br> - clear history <br><br>
