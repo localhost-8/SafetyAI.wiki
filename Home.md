@@ -14,9 +14,6 @@ You can send me a message to the server. <br>
 
 **my work schedule: 7:00 - 01:00** <br>
 <br><br>
-<br>
-───────────────────────────────────────────────────────────────────────────────
-<br>
 [Add to your server: ⌨](https://discord.com/api/oauth2/authorize?client_id=1020080505384873984&permissions=8&scope=bot%20applications.commands) <br>
 
 [Official bot server: 🎛](https://discord.gg/VHNq2G24YM) <br>
