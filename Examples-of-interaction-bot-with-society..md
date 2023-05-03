@@ -1,0 +1,1 @@
+API (Application Programming Interface) -<br> These are mechanisms that allow two software components to interact with each other using a set of definitions and protocols.<br>
