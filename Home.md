@@ -13,7 +13,9 @@ If, you have questions or suggestions. <br>
 You can send me a message to the server. <br>
 
 **my work schedule: 7:00 - 01:00** <br>
-<br><br>
+<br>
+We apologize for the temporary updates, we are trying to make the neural network better and more efficient!<br>
+We are now temporarily clearing files from these data remnants, we upload our files ourselves using the command: ``[/history](https://github.com/localhost-8/SafetyAI/wiki/How-do-I-view-the-latest-saved-data%3F)``<br>
 >*** ***
 [Add to your server: ⌨](https://discord.com/api/oauth2/authorize?client_id=1020080505384873984&permissions=8&scope=bot%20applications.commands) <br>
 
@@ -21,7 +23,7 @@ You can send me a message to the server. <br>
 
 [Developer Terms of Service: 🔍](https://discord.com/developers/docs/policies-and-agreements/developer-terms-of-service) <br>
 
-[Discord Developer Policy: 📋](https://discord.com/developers/docs/policies-and-agreements/developer-policy) <br>
+]Discord Developer Policy: 📋](https://discord.com/developers/docs/policies-and-agreements/developer-policy) <br>
 
 [Learn more about bot users: 📦](https://discord.com/developers/docs/topics/oauth2#bots) <br>
 
