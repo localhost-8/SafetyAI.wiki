@@ -27,7 +27,7 @@ HOST_Channel Locked. 2.0 V - mentioning links to websites. <br>
 Explanation: <br>
  The machine closes the chat to the user for a certain amount of time as a punishment. <br>
 <br>
-**Class checking the client in the database:** <br>
+[**Class checking the client in the database:**](https://github.com/localhost-8/SafetyAI/wiki/What-is-malware-protection%3F) <br>
 Channel Locked 3.1 - Your account has been blacklisted. <br>
  Explanation: <br>
   The machine bans the user's account for 60 seconds. <br>
