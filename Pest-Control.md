@@ -1,4 +1,4 @@
-
+**To get access to this function, enable its support from the beginning using the command:``/settings``**
 <br><br> **Bot positions:** <br>
  search process 🔎 - searches for data on nearby disks of the server. <br>
  verification ✔ - the chat message has been checked for content. <br>
