@@ -1,0 +1,6 @@
+A public chat with different messages and support for the original style from discord.<br>
+Here, you can read the news from our friends who have their own servers.<br>
+For each post, there will be a link to the server chat. <br>
+The notification about adding a server will be a link to the invitation. <br>
+Thus, you will be able to create a huge network of Northerners with the news of the day.<br>
+We think that in the future the network will develop and become one of the largest!<br>
