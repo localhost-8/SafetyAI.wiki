@@ -1,4 +1,4 @@
-**To get access to this function, enable its support from the beginning using the command:[``/settings``**](https://github.com/localhost-8/SafetyAI/wiki/Temporary-account-in-the-system)
+**To get access to this function, enable its support from the beginning using the command:**[``/settings``](https://github.com/localhost-8/SafetyAI/wiki/Temporary-account-in-the-system)
 <br><br> **Bot positions:** <br>
  search process 🔎 - searches for data on nearby disks of the server. <br>
  verification ✔ - the chat message has been checked for content. <br>
