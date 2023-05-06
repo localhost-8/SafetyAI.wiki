@@ -1,6 +1,6 @@
 
 <br><br>
-**All commands:**
+**Additional commands:**
 <br>
 ``/cl_login`` <br>  delete all echo channels. <br><br>
 ``/cl_bad_word2`` <br> - clear the blacklist <br><br>
