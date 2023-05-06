@@ -18,7 +18,7 @@ skip >> 3-system id <br>
   This user is part of the administrative block.  <br>
 <br>
 <br>
-**Class mention content checks:**  <br>
+[**Class mention content checks:**](https://github.com/localhost-8/SafetyAI/wiki/Threat-assessment-system.)  <br>
 HOST_Channel Locked. 1.5 V - mentioning insults towards users or the administrator himself. <br>
 Explanation: <br>
  The machine closes the chat to the user for a certain amount of time as a punishment. <br>
