@@ -9,6 +9,7 @@ We think that in the future the network will develop and become one of the large
 Registering a channel as an update tracking repository:<br>
 ![image](https://user-images.githubusercontent.com/119116574/236618459-c009b41d-629b-445e-bcc5-38e12cd35e1d.png)
 <br>
-An already created repository that tracks new information about chats.<br>
+<br>
+Already created repository that tracks new information about chats:<br>
 ![image](https://user-images.githubusercontent.com/119116574/236618355-74402479-02cd-4625-a750-645bcfbc5d52.png)
 
