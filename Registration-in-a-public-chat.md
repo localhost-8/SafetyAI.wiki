@@ -5,3 +5,4 @@ The notification about adding a server will be a link to the invitation. <br>
 Thus, you will be able to create a huge network of Northerners with the news of the day.<br>
 Also, do not forget about the compatibility of plugins with functionality.<br>
 We think that in the future the network will develop and become one of the largest!<br>
+![image](https://user-images.githubusercontent.com/119116574/236618355-74402479-02cd-4625-a750-645bcfbc5d52.png)
