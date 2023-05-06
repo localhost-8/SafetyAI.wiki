@@ -9,12 +9,12 @@ I can post the latest developments in the discord chats. <br>
 And also create public chats to bring people together in 15 minutes. <br>
 In addition, I can collect general votes for changing people's moods. <br>
 So if you're in a bad mood, you can make it better for others. <br>
-If, you have questions or suggestions. <br>
+IF, you have questions or suggestions. <br>
 You can send me a message to the server. <br>
 
 **my work schedule: 7:00 - 01:00** <br>
 <br>
-If you want to create your own server chain and public chat, then through our project you can get this function:[``/login_echo``](https://github.com/localhost-8/SafetyAI/wiki/Registration-in-a-public-chat)
+IF you want to create your own server chain and public chat, then through our project you can get this function:[``/login_echo``](https://github.com/localhost-8/SafetyAI/wiki/Registration-in-a-public-chat)
 <br>
 We are now temporarily clearing files from these data remnants, we upload our files ourselves using the command: [``/history``](https://github.com/localhost-8/SafetyAI/wiki/How-do-I-view-the-latest-saved-data%3F)<br>
 >*** ***
