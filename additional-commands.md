@@ -6,9 +6,6 @@
 ``/cl_bad_word2`` <br> - clear the blacklist <br><br>
 ``/cl_history`` <br> - clear history <br><br>
 ``/cl_index`` <br> - clear the index <br><br>
-``/qrule34`` <br>  - content for 18+ <br><br>
-``/rule34`` <br>  - content for 18+ <br><br>
-``/nsfw`` <br> - content for 18+ <br><br>
 ``/webhook`` ``/webhook2`` <br>  - webhook management <br><br>
 ``/changestatus`` <br> - change the status of the bot <br><br>
 ``/login_echo`` <br> - register input/output. <br><br>
