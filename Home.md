@@ -14,7 +14,7 @@ You can send me a message to the server. <br>
 
 **my work schedule: 7:00 - 01:00** <br>
 <br>
-IF you want to create your own server chain and public chat, then through our project you can get this function:[``/login_echo``](https://github.com/localhost-8/SafetyAI/wiki/Registration-in-a-public-chat)
+IF you want to create your own server chain and public chat, then through our project you can get this function: [``/login_echo``](https://github.com/localhost-8/SafetyAI/wiki/Registration-in-a-public-chat)
 <br>
 IF you need to remove some channels from the check list, then this page in the plugin settings will help you: [``moderation``](https://github.com/localhost-8/SafetyAI/wiki/How-to-disable-moderation-on-some-channel%3F)<br>
 <br>
