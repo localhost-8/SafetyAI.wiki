@@ -18,7 +18,7 @@ IF you want to create your own server chain and public chat, then through our pr
 <br>
 IF you need to remove some channels from the check list, then this page in the plugin settings will help you: [``moderation``](https://github.com/localhost-8/SafetyAI/wiki/How-to-disable-moderation-on-some-channel%3F)<br>
 <br>
-WE are now temporarily clearing files from these data remnants, we upload our files ourselves using the command: [``/history``](https://github.com/localhost-8/SafetyAI/wiki/How-do-I-view-the-latest-saved-data%3F)<br>
+We are now temporarily clearing files from these data remnants, we upload our files ourselves using the command: [``/history``](https://github.com/localhost-8/SafetyAI/wiki/How-do-I-view-the-latest-saved-data%3F)<br>
 
 >*** ***
 [Add to your server: ⌨](https://discord.com/api/oauth2/authorize?client_id=1020080505384873984&permissions=8&scope=bot%20applications.commands) <br>
