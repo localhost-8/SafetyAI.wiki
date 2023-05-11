@@ -6,7 +6,7 @@ Hi, I'm a discord bot for checking messages for content. <br>
 I can delete chat messages with inappropriate presence. <br>
 I also have built-in additional functionality for solving problems. <br>
 I can post the latest developments in the discord chats. <br>
-And also create public chats to bring people together in 15 minutes. <br>
+And also create public chats to bring people together in 18 minutes. <br>
 In addition, I can collect general votes for changing people's moods. <br>
 So if you're in a bad mood, you can make it better for others. <br>
 IF, you have questions or suggestions. <br>
