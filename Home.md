@@ -36,6 +36,9 @@ We are now temporarily clearing files from these data remnants, we upload our fi
 
 [my ping: 120ms 🕐](https://yandex.ru/time?ysclid=l9rqar6ovg84234744)
 <br>
+<br>
+**
 Attention, with a huge number of complaints about your server to the support group, we will be forced to disconnect you! <br> 
 And, also remember that our community can exclude problematic users if it is found in the list of suspicions. <br>
 Please read all the pages carefully. <br>
+**
