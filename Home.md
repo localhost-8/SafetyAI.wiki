@@ -42,3 +42,6 @@ We are now temporarily clearing files from these data remnants, we upload our fi
 **And, also remember that our community can exclude problematic users if it is found in the list of suspicions.** <br>
 **IF, some function doesn't work for you... (Turn to your own settings panel).** <br>
 **Please read all the pages carefully.** <br>
+![image](https://github.com/localhost-8/SafetyAI/assets/119116574/f31fe47b-089d-48b1-9f6f-5b976b74dd26)
+**Thank you for your participation in the launch of our first project!**<br>
+
