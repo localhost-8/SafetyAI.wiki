@@ -40,6 +40,5 @@ We are now temporarily clearing files from these data remnants, we upload our fi
 
 **Attention, with a huge number of complaints about your server to the support group, we will be forced to disconnect you!** <br> 
 **And, also remember that our community can exclude problematic users if it is found in the list of suspicions.** <br>
-**If, some function doesn't work for you...** <br>
-**Turn to your own settings panel.** <br>
+**If, some function doesn't work for you...**(Turn to your own settings panel).** <br>
 **Please read all the pages carefully.** <br>
