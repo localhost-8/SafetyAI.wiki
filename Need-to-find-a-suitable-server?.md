@@ -1,4 +1,4 @@
-``/qlist`` is one of the few search engines by **name** or **id**.
+[``/qlist``](https://github.com/localhost-8/SafetyAI/wiki/Need-to-find-a-suitable-server%3F) is one of the few search engines by **name** or **id**.
 > *** ***
 + Fastest search
 + Ivindial link for each.
