@@ -44,5 +44,5 @@ We are now temporarily clearing files from these data remnants, we upload our fi
 **Please read all the pages carefully.** <br>
 <br>
 **Thank you for your participation in the launch of our first project!**<br>
-![image](https://i.pinimg.com/originals/75/6f/b6/756fb6dafffef585166d44062c599359.gif)
+![image](756fb6dafffef585166d44062c599359.gif)
 
