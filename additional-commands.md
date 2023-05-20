@@ -25,3 +25,4 @@
 ``/qchdel`` <br> - isolation channel. <br><br>
 ``/remove`` <br>- remove a role from a user. <br><br>
 ``/browser`` <br> - search for information on a subject. <br><br>
+![image](https://raw.githubusercontent.com/localhost-8/SafetyAI/main/W46q.gif)
