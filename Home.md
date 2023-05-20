@@ -44,5 +44,5 @@ We are now temporarily clearing files from these data remnants, we upload our fi
 **Please read all the pages carefully.** <br>
 <br>
 **Thank you for your participation in the launch of our first project!**<br>
-![image](https://github.com/localhost-8/SafetyAI/assets/119116574/f31fe47b-089d-48b1-9f6f-5b976b74dd26)
+![image](https://i.pinimg.com/originals/75/6f/b6/756fb6dafffef585166d44062c599359.gif)
 
