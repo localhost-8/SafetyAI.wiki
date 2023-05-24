@@ -28,6 +28,10 @@ We are now temporarily clearing files from these data remnants, we upload our fi
 
 [Official bot server: 🎛](https://discord.gg/VHNq2G24YM) <br>
 
+[website with support: ☁](https://staffuser.github.io/chat/) <br>
+
+[Snake web: 🌐](https://staffuser.github.io/web/) <br>
+
 [Developer Terms of Service: 🔍](https://discord.com/developers/docs/policies-and-agreements/developer-terms-of-service) <br>
 
 [Discord Developer Policy: 📋](https://discord.com/developers/docs/policies-and-agreements/developer-policy) <br>
