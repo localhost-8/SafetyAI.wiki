@@ -3,3 +3,4 @@ His main task at the same time is to maintain communication with a person.<br>
 If, you describe to him the full content of your opinion.<br>
 Then, he will respond with more detailed answers in response.<br>
 Sometimes, he can respond with a full representation of it.<br>
+![image](https://github.com/localhost-8/SafetyAI/assets/119116574/6dd08d7f-ebc7-465a-aed7-69b69d71fcc0)
