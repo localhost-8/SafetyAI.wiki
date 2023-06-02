@@ -26,7 +26,7 @@ We are now temporarily clearing files from these data remnants, we upload our fi
 >*** ***
 [Add to your server: ⌨](https://discord.com/api/oauth2/authorize?client_id=1020080505384873984&permissions=8&scope=bot%20applications.commands) <br>
 
-[Official bot server: 🎛](https://discord.gg/VHNq2G24YM) <br>
+[Official bot server: 🎛](https://discord.gg/WjGS2Q8h5G) <br>
 
 [Developer Terms of Service: 🔍](https://discord.com/developers/docs/policies-and-agreements/developer-terms-of-service) <br>
 
