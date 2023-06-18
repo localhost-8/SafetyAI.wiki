@@ -28,11 +28,11 @@ We are now temporarily clearing files from these data remnants, we upload our fi
 
 [Official bot server: 🎛](https://discord.gg/WjGS2Q8h5G) <br>
 
+[Learn more about bot users: 📦](https://discord.com/developers/docs/topics/oauth2#bots) <br>
+
 [Developer Terms of Service: 🔍](https://discord.com/developers/docs/policies-and-agreements/developer-terms-of-service) <br>
 
 [Discord Developer Policy: 📋](https://discord.com/developers/docs/policies-and-agreements/developer-policy) <br>
-
-[Learn more about bot users: 📦](https://discord.com/developers/docs/topics/oauth2#bots) <br>
 
 [website with support: ☁](https://staffuser.github.io/chat/) <br>
 
