@@ -34,11 +34,11 @@ We are now temporarily clearing files from these data remnants, we upload our fi
 
 [Learn more about bot users: 📦](https://discord.com/developers/docs/topics/oauth2#bots) <br>
 
+[website with support: ☁](https://staffuser.github.io/chat/) <br>
+
 [Official wiki: 🍷](https://pixs-organization.gitbook.io/wiki/) <br>
 
 [Snake web: 🌐](https://staffuser.github.io/web/) <br>
-
-[website with support: ☁](https://staffuser.github.io/chat/) <br>
 
 [𝙢𝙮 𝙘𝙧𝙚𝙖𝙩𝙤𝙧: 💎](https://discord.com/channels/@me/931586817713668177) <br>
 
