@@ -28,9 +28,9 @@ We are now temporarily clearing files from these data remnants, we upload our fi
 
 [Official bot server: 🎛](https://discord.gg/WjGS2Q8h5G) <br>
 
-[website with support: ☁](https://staffuser.github.io/chat/) <br>
-
 [Weblink: ☕](https://safetyai.ru/) <br>
+
+[website with support: ☁](https://staffuser.github.io/chat/) <br>
 
 [Learn more about bot users: 📦](https://discord.com/developers/docs/topics/oauth2#bots) <br>
 
