@@ -30,6 +30,14 @@ We are now temporarily clearing files from these data remnants, we upload our fi
 
 [website with support: ☁](https://staffuser.github.io/chat/) <br>
 
+[Weblink: ☕](https://safetyai.ru/) <br>
+
+[Learn more about bot users: 📦](https://discord.com/developers/docs/topics/oauth2#bots) <br>
+
+[Developer Terms of Service: 🔍](https://discord.com/developers/docs/policies-and-agreements/developer-terms-of-service) <br>
+
+[Discord Developer Policy: 📋](https://discord.com/developers/docs/policies-and-agreements/developer-policy) <br>
+
 [Official wiki: 🍷](https://pixs-organization.gitbook.io/wiki/) <br>
 
 [Snake web: 🌐](https://staffuser.github.io/web/) <br>
@@ -37,12 +45,6 @@ We are now temporarily clearing files from these data remnants, we upload our fi
 [𝙢𝙮 𝙘𝙧𝙚𝙖𝙩𝙤𝙧: 💎](https://discord.com/channels/@me/931586817713668177) <br>
 
 [my ping: 120ms 🕐](https://yandex.ru/time?ysclid=l9rqar6ovg84234744) <br>
-
-[Learn more about bot users: 📦](https://discord.com/developers/docs/topics/oauth2#bots) <br>
-
-[Developer Terms of Service: 🔍](https://discord.com/developers/docs/policies-and-agreements/developer-terms-of-service) <br>
-
-[Discord Developer Policy: 📋](https://discord.com/developers/docs/policies-and-agreements/developer-policy) <br>
 <br>
 <br>
 
