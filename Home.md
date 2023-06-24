@@ -36,7 +36,9 @@ We are now temporarily clearing files from these data remnants, we upload our fi
 
 [Discord Developer Policy: 📋](https://discord.com/developers/docs/policies-and-agreements/developer-policy) <br>
 
-[Official wiki: 🍷](https://pixs-organization.gitbook.io/wiki/) <br>
+[version on book: 🍷](https://pixs-organization.gitbook.io/wiki/) <br>
+
+[version on wiki: 🌙](https://github.com/localhost-8) <br>
 
 [Weblink: ☕](https://safetyai.ru/) <br>
 
