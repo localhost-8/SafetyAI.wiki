@@ -5,4 +5,5 @@ Then, he will respond with more detailed answers in response.<br>
 Sometimes, he can respond with a full representation of it.<br>
 > *** ***
 <br>Finished work of the bot at the time of testing:<br>
-![image](https://github.com/localhost-8/SafetyAI/assets/119116574/6dd08d7f-ebc7-465a-aed7-69b69d71fcc0)
+![image](https://github.com/localhost-8/SafetyAI/assets/119116574/2fca8ead-5849-4dea-aa31-589945a1d842)
+
