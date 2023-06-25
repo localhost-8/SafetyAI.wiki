@@ -6,4 +6,9 @@ Sometimes, he can respond with a full representation of it.<br>
 > *** ***
 <br>Finished work of the bot at the time of testing:<br>
 ![image](https://github.com/localhost-8/SafetyAI/assets/119116574/2fca8ead-5849-4dea-aa31-589945a1d842)
-
+> *** ***
+also, if the bot finds a clarification in your sentence that it does not understand.
+he will show the code and fill the cell of his memory with this error.
+3\4 - the generation for the request was accepted as existing.
+4\6 - there are longer words in the library, but even they do not occur.
+6\10 - this content is too unstable unlike built-in cases.
