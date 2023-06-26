@@ -14,4 +14,5 @@ he will show the code and fill the cell of his memory with this error.
 4\6 - there are longer words in the library, but even they do not occur.
 6\10 - this content is too unstable unlike built-in cases.
 > *** ***
-![image](https://github.com/localhost-8/SafetyAI/assets/119116574/52716d96-05de-449f-a79a-e36245294932)
+![image](https://github.com/localhost-8/SafetyAI/assets/119116574/8c826b3a-1e55-4004-a6a8-cda61a583a05)
+
