@@ -9,6 +9,9 @@ Sometimes, he can respond with a full representation of it.<br>
 > *** ***
 also, if the bot finds a clarification in your sentence that it does not understand.
 he will show the code and fill the cell of his memory with this error.
+0\3 - full content check
 3\4 - the generation for the request was accepted as existing.
 4\6 - there are longer words in the library, but even they do not occur.
 6\10 - this content is too unstable unlike built-in cases.
+> *** ***
+![image](https://github.com/localhost-8/SafetyAI/assets/119116574/52716d96-05de-449f-a79a-e36245294932)
